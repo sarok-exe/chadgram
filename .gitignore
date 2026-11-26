@@ -1,0 +1,26 @@
+node_modules/
+venv/
+.venv/
+target/
+build/
+dist/
+*.log
+.env
+# oversized binary artifacts — GitHub hard limit is 100 MB per file
+*.apk
+*.wav
+*.mp4
+*.jar
+*.pack
+*.so
+*.rlib
+*.exe
+*.dll
+*.dylib
+*.a
+*.o
+*.zip
+*.tar.gz
+*.7z
+*.iso
+*.img

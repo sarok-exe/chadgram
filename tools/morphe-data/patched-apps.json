@@ -1,0 +1,21 @@
+{
+    "version": 1,
+    "records": [
+        {
+            "packageName": "com.instagram.android",
+            "currentPackageName": "com.instagram.android.chadgram",
+            "displayName": "com.instagram.android",
+            "apkVersion": "452.1.0.53.64",
+            "apkVersionCode": 385811005,
+            "inputApkPath": "/home/sarok/projects/chadgram/build/merged/ig452-universal.apk",
+            "outputApkPath": "/home/sarok/projects/chadgram/chadgram.apk",
+            "outputApkSha256": "a16a1df3c15f13edfd1467173b7282c837d52f73c33e7572ce0920763e40c32a",
+            "outputApkSize": 160218193,
+            "patchSelectionByBundle": {},
+            "patchOptionValues": {},
+            "sourcesSnapshot": [],
+            "patchedAt": 1795374028272,
+            "patchedWithMorpheVersion": "1.19.0-dev.19"
+        }
+    ]
+}
